@@ -23,7 +23,7 @@ These are third-party WordPress files under their own GPL licences and are not e
 ## Pages
 
 Every page below opens with a documentation header: program name, description, author and a
-history table. 76 pages.
+history table. 74 pages.
 
 | File | Page title |
 |---|---|
@@ -73,7 +73,6 @@ history table. 76 pages.
 | `destination/middle-east/united-arab-emirates/dubai/index.html` | Dubai |
 | `destination/middle-east/united-arab-emirates/index.html` | United Arab Emirates |
 | `from-where-to-get-the-best-eiffel-tower-view/index.html` | From where to get the best Eiffel tower view? |
-| `hello-world/index.html` | Hello world! |
 | `historical-places-to-visit-in-italy/index.html` | Historical places to visit in Italy |
 | `how-to-get-a-ferrari-in-abu-dhabi/index.html` | How to get a Ferrari in Abu Dhabi? |
 | `index.html` | Blog Website |
@@ -83,7 +82,6 @@ history table. 76 pages.
 | `page/3/index.html` | Blog Website |
 | `page/4/index.html` | Blog Website |
 | `paragliding-in-100-fethiye-turkey/index.html` | Paragliding in 100$ Fethiye Turkey |
-| `sample-page/index.html` | Sample Page |
 | `tag/budget-friendly/index.html` | Budget Friendly |
 | `tag/budget-friendly/page/2/index.html` | Budget Friendly |
 | `tag/jet-ski/index.html` | Jet-Ski |
@@ -122,3 +120,4 @@ The raster pictures under `wp-content/uploads/` that were PNG or JPEG are now We
 | 09/28/2026 | Initial Implementation | EPPE |
 | 11/10/2026 | Added file headers and docs | EPPE |
 | 11/10/2026 | Converted images to WebP | EPPE |
+| 12/08/2026 | Practice content clean-up | EPPE |

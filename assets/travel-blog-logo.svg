@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+Program name : travel-blog-logo.svg
+Description  : Wordmark logo for The Travel Blog.
+Author       : Exanes, Evan Prens
+Date Compiled: 2026-12-08
+
+History
+Date          Description                       Programmer name
+2026-12-08    Initial Implementation            EPPE
+-->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 168" width="640" height="168" role="img" aria-label="The Travel Blog">
+  <text x="0" y="84" dominant-baseline="central" fill="#ffffff" font-family="Georgia, serif" font-size="76" font-weight="700" textLength="600">The Travel Blog</text>
+</svg>
